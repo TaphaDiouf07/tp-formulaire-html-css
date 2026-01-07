@@ -1,0 +1,86 @@
+section {
+    margin: 10px auto;
+    padding: 15px 20px;
+    width: 700px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+h4 {
+    text-align: center;
+    padding: 10px;
+    background-color: lightgray;
+    margin: 0 -20px 15px -20px;
+    width: auto;
+    
+}
+
+li {
+    font-weight: bold;
+    font-size: 18px;
+    color: red;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    border: 2px solid #5bc0de;
+    border-radius: 5px;
+    background-color: #ffffff;
+}
+
+.groupe-champ {
+    display: flex;
+    align-items: center;
+    padding: 2px 0;
+}
+
+.groupe-champ:nth-child(even) {
+    background-color: #e0f7fa;
+}
+
+.groupe-champ:hover {
+    background-color: lightyellow;
+}
+
+label {
+    font-size: 0.85rem;
+    width: 160px;
+    text-align: left;
+    padding-left: 10px;
+}
+
+input, select {
+    flex: 1;
+    height: 25px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin: 5px 15px 5px 0;
+    padding: 2px 5px;
+}
+
+.fin {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+button {
+    padding: 8px;
+    width: 120px;
+    color: #fff;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-valider { background-color: #5cb85c; }
+.btn-annuler { background-color: #d9534f; }
+
+.btn-annuler:hover, .btn-valider:hover {
+    filter: brightness(90%);
+}

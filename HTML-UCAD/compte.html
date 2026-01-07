@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="compte.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <section>
+        <h4>Création de votre compte d'accés</h4>
+        <ul>
+            <li>Tous les champs sont obligatoires</li>
+            <li>Le mot de passe doit contenir 8 caractères minimum avec un mélange de chiffres et de lettres.</li>
+        </ul>
+        <form>
+            <div class="groupe-champ">
+                <label class="type-id" for="type d'identifiant">Type d'identifiant :</label>
+                <select id="type d'identifiant">
+                    <option disabled selected>Selectionnez le type d'identifiant</option>
+                    <option>Numéro Carte d'étudiant</option>
+                    <option>Numéro Table</option>
+                    <option>CIN/Passeport</option>
+                    <option>INE</option>
+                </select>
+            </div>
+            <div class="groupe-champ">
+                <label class="votre-id" for="Votre Identifiant">Votre Identifiant :</label>
+                <input type="text" name="Votre-id" id="Votre Id" placeholder="Votre Identifiant">
+            </div>
+            <div class="groupe-champ">
+                <label class="nom" for="Nom">Nom:</label>
+                <input type="text" name="Nom" id="Nom" placeholder="Nom de famille">
+            </div>
+            <div class="groupe-champ">
+                <label class="titre" for="prénom">Prénoms:</label>
+                <input type="text" name="prénom" id="prénom" placeholder="Prénoms">
+            </div>
+            <div class="groupe-champ">
+                <label class="titre" for="Password">Mot de Passe:</label>
+                <input type="password" name="Password" id="Password" placeholder="Créer un mot de passe">
+            </div>
+            <div class="groupe-champ">
+                <label class="titre" for="Password confirm">Confirmation du mot de passe:</label>
+                <input type="password" name="Password confirm" id="Password confirm"
+                    placeholder="Confirmer votre mot de passe">
+            </div>
+            <div class="groupe-champ">
+                <label class="titre" for="email">E-mail Personnel:</label>
+                <input type="email" name="email" id="email" placeholder="E-mail personnel">
+            </div>
+            <div class="groupe-champ">
+                <label class="titre" for="Captcha">Captcha :</label>
+                <input type="Captcha" name="Captcha" id="Captcha" placeholder="Saisissez les caractères">
+            </div>
+        </form>
+        <div class="fin">
+            <button class="btn-valider">Valider</button>
+            <button class="btn-annuler">Annuler</button>
+        </div>
+    </section>
+</body>
+
+</html>
